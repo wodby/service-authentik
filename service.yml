@@ -20,9 +20,9 @@ options:
   digest: sha256:1675a017c46ba7f4f15333aeafeeb64538c581673bcbcd36af872cdf7de4e7f7
   default: true
 - version: '2026.5'
-  tag: '2026.5.9'
+  tag: '2026.5.10'
 
-  digest: sha256:1b666c92d20546db0a32ce20f6c37276bae50687c35e96fc6fd8c3a0d4599308
+  digest: sha256:546bf46065fb95bfdc1f0b2d0f649da063399683c7feb9847c19cb2dee0c388a
 endpoints:
 - name: authentik
   ports:
